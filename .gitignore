@@ -1,0 +1,8 @@
+# Windows Zone.Identifier metadata files copied into the repository.
+*.Identifier
+
+# Optional local build directory.
+build/
+
+# Default gcc output such as a.out.
+*.out
